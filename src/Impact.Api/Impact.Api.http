@@ -1,0 +1,6 @@
+@Impact.Api_HostAddress = http://localhost:5030
+
+GET {{Impact.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

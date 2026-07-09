@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Impact.Api/Impact.Api.csproj" />
+    <Project Path="src/Impact.Core/Impact.Core.csproj" />
+    <Project Path="src/Impact.Infrastructure/Impact.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Impact.IntegrationTests/Impact.IntegrationTests.csproj" />
+    <Project Path="tests/Impact.UnitTests/Impact.UnitTests.csproj" />
+  </Folder>
+</Solution>
