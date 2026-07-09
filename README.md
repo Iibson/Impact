@@ -166,7 +166,7 @@ dotnet test tests/Impact.IntegrationTests
 
 ## Possible next steps
 
-Deliberately out of scope but natural extensions: API versioning via a header,
-output caching + `ETag`/`Cache-Control`, rate limiting, a distributed cache
-(Redis) behind the same `HybridCache` abstraction, OpenTelemetry traces/metrics,
-and cursor-based pagination for very deep pages.
+Natural extensions, not yet implemented: API versioning via a header, output
+caching + `ETag`/`Cache-Control`, rate limiting, a distributed cache (Redis)
+behind the same `HybridCache` abstraction, OpenTelemetry traces/metrics, and
+cursor-based pagination for very deep pages.

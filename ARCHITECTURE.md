@@ -1,8 +1,8 @@
 # Architecture & design decisions
 
-This document explains *why* the code is shaped the way it is. The brief looked
-like "wrap an API", but the interesting engineering is in compensating for what
-the upstream API **doesn't** do.
+This document explains *why* the code is shaped the way it is. On the surface
+this is "wrap an API", but the interesting engineering is in compensating for
+what the upstream API **doesn't** do.
 
 ## The core problem
 
@@ -138,6 +138,6 @@ invisible to callers.
 
 ## Deliberate non-goals
 
-Auth, a database, and Docker were out of scope for this exercise. The seams for
+Auth, a database, and Docker are intentionally out of scope. The seams for
 them exist (options, DI, the cache abstraction), so they can be added without
 rework.
