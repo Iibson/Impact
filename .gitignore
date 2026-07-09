@@ -483,3 +483,7 @@ $RECYCLE.BIN/
 
 # Personal / local notes (not shipped)
 DEV_NOTES.md
+
+# Playwright screenshots / artifacts
+.playwright-mcp/
+/*.png
